@@ -33,6 +33,7 @@ A small fast model that skips a rule the skill already states is a model limit, 
 ## Stay model- and host-neutral
 
 - Never name a model, a model version, or a model provider in `skills/`. Refer to model tiers: small fast model, balanced model, most capable model.
+- One exception: a skill may name an optional image generator that the maintainer chose, as `pro-blender` does with GPT Image, if it still works without it.
 - Name hosts and their folders only in `README.md` and in each skill's installation page under `docs/`, where installation needs them. A skill speaks of "the host" and "the folder where the host keeps its project configuration".
 - Do not hard-code plan limits such as a window length; read them from the host.
 

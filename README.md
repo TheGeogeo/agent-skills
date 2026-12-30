@@ -19,6 +19,7 @@ This repository collects instruction-based skills in the Agent Skills format. Ea
 | Skill | What it does | Documentation |
 | --- | --- | --- |
 | [`planning-and-progress-tracking`](skills/planning-and-progress-tracking/SKILL.md) | Turns substantial multi-step work into a tracking folder of verifiable tasks, keeps it accurate while work proceeds, and leaves a reliable handoff for the next chat or agent. | [Overview](docs/planning-and-progress-tracking/README.md) · [Installation](docs/planning-and-progress-tracking/installation.md) · [Usage](docs/planning-and-progress-tracking/usage.md) · [How it works](docs/planning-and-progress-tracking/how-it-works.md) |
+| [`pro-blender`](skills/pro-blender/SKILL.md) | Builds editable Blender models from briefs or references, checks how parts fit and move, and reviews stills and animation. | [Overview](docs/pro-blender/README.md) · [Installation](docs/pro-blender/installation.md) · [Usage](docs/pro-blender/usage.md) |
 
 ## Installation
 
@@ -73,7 +74,7 @@ agent-skills/
 ## Design principles
 
 - **Self-contained:** each skill directory installs on its own and carries its own license.
-- **Portable:** skills work across projects and agents that support the format, and name no model or model provider.
+- **Portable:** skills work across projects and agents that support the format without requiring a specific model provider.
 - **Proportional:** a skill scales its process to the work, so small, obvious changes stay small.
 - **Lightweight:** skills are Markdown instructions; any dependency or script needs a concrete benefit that justifies its maintenance cost.
 - **Guidance, not enforcement:** a skill shapes how the agent works; your agent's permissions and your delivery rules still apply.

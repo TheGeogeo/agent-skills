@@ -1,0 +1,24 @@
+{
+  "units": "mm",
+  "origin": "center of the base underside",
+  "axes": {"x": "travel", "y": "depth", "z": "up"},
+  "parts": [
+    {"id": "base", "center": [0, 0, 6], "size": [240, 80, 12]},
+    {"id": "rail", "center": [0, 0, 16], "size": [200, 20, 8]},
+    {"id": "left_stop", "center": [-96, 0, 26], "size": [8, 40, 12]},
+    {"id": "right_stop", "center": [96, 0, 26], "size": [8, 40, 12]},
+    {"id": "carriage", "center": [0, 0, 25], "size": [40, 36, 10]}
+  ],
+  "contacts": [
+    ["base", "rail"],
+    ["rail", "left_stop"],
+    ["rail", "right_stop"],
+    ["rail", "carriage"]
+  ],
+  "travel": {
+    "part": "carriage",
+    "axis": "x",
+    "limits": [-70, 70],
+    "minimum_stop_gap": 2
+  }
+}
